@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ramayana — Inner Meaning | ರಾಮಾಯಣ ಅಂತರಾರ್ಥ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400&family=Noto+Serif+Kannada:wght@400;700&family=Source+Sans+3:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#FDFAF5;
+  --surface:#FFF8EE;
+  --border:#E8DFC8;
+  --text:#2C1810;
+  --text2:#6B4E2A;
+  --text3:#9A7550;
+  --accent:#8B3A0F;
+  --accent2:#C4571A;
+}
+
+html,body{height:100%;background:var(--bg);color:var(--text)}
+
+/* subtle parchment texture via radial gradient */
+body{
+  background-image:
+    radial-gradient(ellipse at 20% 10%, #F5EDD8 0%, transparent 55%),
+    radial-gradient(ellipse at 80% 90%, #EDE0C4 0%, transparent 55%);
+  background-color:var(--bg);
+  font-family:'Source Sans 3',sans-serif;
+}
+
+.page{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:32px 24px;text-align:center}
+
+/* decorative top rule */
+.rule{width:60px;height:2px;background:linear-gradient(90deg,transparent,var(--accent2),transparent);margin:0 auto 28px}
+
+/* flame / lamp icon */
+.lamp{font-size:36px;margin-bottom:16px;line-height:1;animation:flicker 3s ease-in-out infinite}
+@keyframes flicker{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.85;transform:scale(1.04)}}
+
+.title-kn{
+  font-family:'Noto Serif Kannada',serif;
+  font-size:clamp(20px,5vw,28px);
+  font-weight:700;
+  color:var(--accent);
+  line-height:1.4;
+  margin-bottom:6px;
+}
+.title-en{
+  font-family:'Lora',serif;
+  font-size:clamp(14px,3.5vw,18px);
+  font-weight:400;
+  font-style:italic;
+  color:var(--text3);
+  margin-bottom:6px;
+  letter-spacing:.3px;
+}
+.subtitle{
+  font-size:13px;
+  color:var(--text3);
+  max-width:380px;
+  line-height:1.65;
+  margin:0 auto 32px;
+}
+.subtitle em{color:var(--text2);font-style:normal}
+
+.rule2{width:40px;height:1px;background:var(--border);margin:0 auto 32px}
+
+/* language buttons */
+.btn-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+.btn{
+  display:flex;flex-direction:column;align-items:center;gap:8px;
+  text-decoration:none;
+  border:1.5px solid var(--border);
+  border-radius:14px;
+  padding:22px 28px;
+  background:var(--surface);
+  color:var(--text);
+  transition:border-color .18s,box-shadow .18s,transform .18s,background .18s;
+  min-width:150px;
+  cursor:pointer;
+}
+.btn:hover{
+  border-color:var(--accent2);
+  box-shadow:0 4px 18px rgba(139,58,15,.12);
+  transform:translateY(-2px);
+  background:#fff;
+}
+
+.btn-flag{font-size:28px;line-height:1}
+.btn-lang{font-size:16px;font-weight:600;color:var(--accent)}
+.btn-lang-kn{font-family:'Noto Serif Kannada',serif}
+.btn-lang-en{font-family:'Lora',serif}
+.btn-desc{font-size:11px;color:var(--text3);line-height:1.4;text-align:center}
+
+/* footer */
+.footer{margin-top:48px;font-size:11px;color:var(--text3);line-height:1.6}
+.footer a{color:var(--text3);text-decoration:none;border-bottom:1px solid var(--border)}
+.footer a:hover{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="lamp">🪔</div>
+  <div class="rule"></div>
+
+  <div class="title-kn">ರಾಮಾಯಣ ಅಂತರಾರ್ಥ</div>
+  <div class="title-en">The Inner Meaning of the Rāmāyana</div>
+
+  <p class="subtitle">
+    Based on <em>Śrīmadhrāmāyaṇada Antarārtha</em> by Yadatōre Subbarāya Śarma —
+    the Rāmāyana as a map of the human soul's journey to liberation.
+  </p>
+
+  <div class="rule2"></div>
+
+  <div class="btn-row">
+    <a class="btn" href="kannada.html">
+      <span class="btn-flag">🇮🇳</span>
+      <span class="btn-lang btn-lang-kn">ಕನ್ನಡ</span>
+      <span class="btn-desc">ಕನ್ನಡದಲ್ಲಿ ಓದಿ</span>
+    </a>
+    <a class="btn" href="english.html">
+      <span class="btn-flag">🔤</span>
+      <span class="btn-lang btn-lang-en">English</span>
+      <span class="btn-desc">Read in English</span>
+    </a>
+  </div>
+
+  <div class="footer">
+    <p>@SimpleAndSpiritual · Simplified Spirituality</p>
+  </div>
+
+</div>
+</body>
+</html>

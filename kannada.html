@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ರಾಮಾಯಣ ಅಂತರಾರ್ಥ — ಕನ್ನಡ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Kannada:wght@400;600;700&family=Noto+Sans+Kannada:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#FDFAF5;--surface:#FFF8EE;--border:#E8DFC8;--border2:#D4C4A0;
+  --text:#2C1810;--text2:#6B4E2A;--text3:#9A7550;
+  --accent:#8B3A0F;--accent2:#C4571A;
+  --radius:10px;
+}
+body{background:var(--bg);color:var(--text);font-family:'Noto Sans Kannada',sans-serif;min-height:100vh}
+.top-bar{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;border-bottom:0.5px solid var(--border);background:var(--surface)}
+.back-btn{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--text3);text-decoration:none;transition:color .15s}
+.back-btn:hover{color:var(--accent)}
+.back-btn svg{width:16px;height:16px}
+.lang-badge{font-size:11px;padding:3px 10px;border-radius:20px;background:var(--border);color:var(--text2);font-weight:500}
+.hero{padding:32px 24px 20px;max-width:760px;margin:0 auto}
+.hero-title{font-family:'Noto Serif Kannada',serif;font-size:22px;font-weight:700;color:var(--accent);line-height:1.4;margin-bottom:6px}
+.hero-sub{font-size:13px;color:var(--text3);line-height:1.6}
+.widget-wrap{max-width:760px;margin:0 auto;padding:0 24px 48px}
+
+/* Arc */
+.arc{display:flex;align-items:flex-start;gap:0;padding:1rem 0 1.25rem;overflow-x:auto}
+.an{display:flex;flex-direction:column;align-items:center;gap:5px;cursor:pointer;flex-shrink:0;width:84px}
+.ac{width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:500;text-align:center;line-height:1.2;transition:transform .18s,box-shadow .18s;font-family:'Noto Sans Kannada',sans-serif}
+.an.on .ac{transform:scale(1.18);box-shadow:0 0 0 3px var(--border2)}
+.al{font-size:10px;text-align:center;line-height:1.35;font-family:'Noto Sans Kannada',sans-serif}
+.arr{color:var(--text3);font-size:18px;flex-shrink:0;margin-top:15px;padding:0 1px}
+
+/* Panel */
+.panel{border:0.5px solid var(--border2);border-radius:var(--radius);overflow:hidden;background:#fff}
+.kh{padding:14px 16px 12px}
+.kt{font-family:'Noto Serif Kannada',serif;font-size:15px;font-weight:700;margin:0 0 4px}
+.ks{font-size:12px;margin:0;line-height:1.55;font-style:italic;opacity:.85}
+.ev{border-top:0.5px solid var(--border);cursor:pointer;transition:background .12s}
+.ev:hover{background:#FDFAF5}
+.et{display:flex;align-items:flex-start;gap:10px;padding:10px 16px}
+.en{font-size:11px;color:var(--text3);min-width:20px;flex-shrink:0;padding-top:2px}
+.es{font-size:13px;font-weight:500;color:var(--text);flex:1;line-height:1.5;font-family:'Noto Sans Kannada',sans-serif}
+.ei{font-size:12px;color:var(--text3);flex-shrink:0;padding-top:2px;transition:transform .15s}
+.ev.open .ei{transform:rotate(180deg)}
+.eb{display:none;padding:2px 16px 12px 46px}
+.ev.open .eb{display:block}
+.em{font-size:13px;color:var(--text2);line-height:1.7;margin:4px 0 0;font-family:'Noto Sans Kannada',sans-serif}
+</style>
+</head>
+<body>
+
+<div class="top-bar">
+  <a class="back-btn" href="index.html">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+    ಮುಖಪುಟಕ್ಕೆ
+  </a>
+  <span class="lang-badge">ಕನ್ನಡ</span>
+</div>
+
+<div class="hero">
+  <div class="hero-title">ರಾಮಾಯಣ ಅಂತರಾರ್ಥ</div>
+  <div class="hero-sub">ಶ್ರೀಮದ್ರಾಮಾಯಣದ ಅಂತರಾರ್ಥ — ಯದತೋರೆ ಸುಬ್ಬರಾಯ ಶರ್ಮ ಅವರ ವ್ಯಾಖ್ಯಾನ. ಕಾಂಡ ಆರಿಸಿ, ಘಟನೆ ಒತ್ತಿ ಒಳ ಅರ್ಥ ತಿಳಿಯಿರಿ.</div>
+</div>
+
+<div class="widget-wrap">
+  <div class="arc" id="arc"></div>
+  <div class="panel" id="panel"></div>
+</div>
+
+<script>
+var S=[
+{lb:'ಬಾಲ',sub:'ಸೃಷ್ಟಿ\nರಹಸ್ಯ',dot:'#3B6D11',bg:'#EAF3DE',tc:'#27500A',
+ th:'ಒಂದು ಮಗು ಹುಟ್ಟುವಾಗ ಅದರ ಮನಸ್ಸು ಹೇಗೆ ರೂಪಗೊಳ್ಳುತ್ತದೆ — ಸೃಷ್ಟಿಯ ರಹಸ್ಯ.',
+ ev:[
+  ['ವಿಷ್ಣು ನಾಲ್ಕು ರೂಪ ತಾಳಿದ','ಒಂದೇ ಆತ್ಮ ನಾಲ್ಕು ರೀತಿ ಕಾಣಿಸುತ್ತದೆ — ಬುದ್ಧಿ (ರಾಮ), ಮನಸ್ಸು (ಲಕ್ಷ್ಮಣ), ಅಹಂಕಾರ (ಭರತ), ಸ್ಮೃತಿ (ಶತ್ರುಘ್ನ). ಇವು ನಮ್ಮ ಒಳಗಿನ ನಾಲ್ಕು ಶಕ್ತಿಗಳು.'],
+  ['ತಾಟಕಿ ವಧೆ','ತಾಟಕಿ = ಅಜ್ಞಾನ. ಸಾಧನೆ ಆರಂಭಕ್ಕೆ ಅಜ್ಞಾನ ಗೆಲ್ಲಬೇಕು — ಇದೇ ಮೊದಲ ಹೆಜ್ಜೆ.'],
+  ['ಅಹಲ್ಯೆ ಮುಕ್ತಿ','ದೇಹ ಅಭಿಮಾನದಿಂದ ಹೆಪ್ಪುಗಟ್ಟಿದ ಮನಸ್ಸು ಜ್ಞಾನ ಸ್ಪರ್ಶದಿಂದ ಮತ್ತೆ ಜೀವಂತ ಆಗುತ್ತದೆ.'],
+  ['ಶಿವ-ಧನಸ್ಸು ಭಂಗ; ಸೀತಾ ವಿವಾಹ','ಶುದ್ಧ ಸ್ವಭಾವ (ಸೀತೆ) + ಬುದ್ಧಿ (ರಾಮ) ಒಂದಾದಾಗ ಮಾತ್ರ ಜ್ಞಾನ ಸಾಧ್ಯ.'],
+  ['ರಾಮ ಅಯೋಧ್ಯೆ ತಲುಪಿದ','ದೇಹದ ಪ್ರತಿ ಅಣುವಿನಲ್ಲೂ ಆ ಪರಮ ಶಕ್ತಿ ತುಂಬಿದೆ — ಸೃಷ್ಟಿ ಪೂರ್ಣ.']
+ ]},
+{lb:'ಅಯೋಧ್ಯಾ',sub:'ದೇಹ\nಪ್ರವೇಶ',dot:'#185FA5',bg:'#E6F1FB',tc:'#0C447C',
+ th:'ದೇಹ ಎಂಬ ಮನೆ ಕಟ್ಟಿಕೊಂಡಿದ್ದೇವೆ — ಆ ಮನೆಯ ನಿರ್ಮಾಣ ಮತ್ತು ಅದರಲ್ಲಿ ವಾಸ ಮಾಡುವ ಕಥೆ.',
+ ev:[
+  ['ಕೈಕೇಯಿ ರಾಮನನ್ನು ಕಾಡಿಗೆ ಕಳಿಸಿದಳು','ಇಚ್ಛೆ (ಕೈಕೇಯಿ) ತಪ್ಪು ದಾರಿ ಹಿಡಿದಾಗ ಬುದ್ಧಿ ರಾಜ್ಯ ಕಳೆದುಕೊಳ್ಳುತ್ತದೆ. ನಮ್ಮ ಆಸೆ ಸ್ವಾರ್ಥಿ ಆದಾಗ ವಿವೇಕ ಮೂಲೆ ಸೇರುತ್ತದೆ.'],
+  ['ಆನಂದಮಯ ಕೋಶ','ಮೊದಲ ಪದರ: ಸಾಮಾನ್ಯ ಸಂತೋಷ ಮತ್ತು ದೇವರ ನಡುವಿನ ತೆಳ್ಳನ ತೆರೆ.'],
+  ['ವಿಜ್ಞಾನಮಯ ಕೋಶ — ಚಿತ್ರಕೂಟ','"ನಾನು ಯಾರು?" ಮೊದಲ ಪ್ರಶ್ನೆ — "ನಾನು ಈ ದೇಹ" ಎಂಬ ಭಾವನೆ ಹುಟ್ಟುತ್ತದೆ.'],
+  ['ಭರತ ಪಾದುಕೆ ಕಟ್ಟಿ ರಾಜ್ಯ ನಡೆಸಿದ','ಅಹಂಕಾರ ಬೇಕು — ಆದರೆ ಬುದ್ಧಿ ಅಧೀನದಲ್ಲಿ. "ನಾನು ಮಾಡಿದೆ" ಎಂಬ ಅಭಿಮಾನ ಇಲ್ಲದೆ ಕರ್ಮ ಮಾಡುವ ಕಲೆ.'],
+  ['ಮನೋಮಯ ಕೋಶ — ಅತ್ರಿ ಆಶ್ರಮ','"ನೀನು ನನ್ನವನು" ಎಂಬ ಸಂಬಂಧ ಭಾವ ಮೂಡಿತು. ಬಯಕೆ ರೂಪ ಪಡೆಯಿತು.']
+ ]},
+{lb:'ಅರಣ್ಯ',sub:'ಇಂದ್ರಿಯ\nಬಂಧನ',dot:'#534AB7',bg:'#EEEDFE',tc:'#3C3489',
+ th:'ಇಂದ್ರಿಯಗಳ ದಾಸ ಆದಾಗ ಏನಾಗುತ್ತದೆ — ಮತ್ತು ಹೊರ ಬರುವ ದಾರಿ.',
+ ev:[
+  ['ಇಂದ್ರಿಯ ಜಾಗೃತಿ','ಬುದ್ಧಿ ಜಾಗೃತ ಆದಾಗ ಕಣ್ಣು, ಕಿವಿ, ಮೂಗು, ನಾಲಿಗೆ, ಸ್ಪರ್ಶ — ಎಲ್ಲ ಇಂದ್ರಿಯ ಒಂದೊಂದಾಗಿ ಕೆಲಸ ಮಾಡಲು ಶುರು.'],
+  ['ಮಾಯಾ ಜಿಂಕೆ','ಚಿನ್ನದ ಜಿಂಕೆ = ಸುಂದರ ವಿಷಯಗಳ ಆಕರ್ಷಣೆ. ಬುದ್ಧಿ ಮೋಹಕ್ಕೆ ಬಿದ್ದಾಗ ಶಕ್ತಿ ಕಳೆದುಹೋಗುತ್ತದೆ.'],
+  ['ಸೀತಾ ಅಪಹರಣ','ಬುದ್ಧಿ ಮತ್ತು ಮನಸ್ಸು ಎರಡೂ ದೂರ ಹೋದಾಗ ಉದ್ರೇಕ (ರಾವಣ) ಶುದ್ಧ ಸ್ವಭಾವ ಕದ್ದುಕೊಳ್ಳುತ್ತದೆ.'],
+  ['ಜಟಾಯು ಪ್ರಾಣ ತ್ಯಾಗ','ಶಾಸ್ತ್ರ ಜ್ಞಾನ (ಗುರು) ಶಕ್ತಿ ಮೀರಿದ ಶತ್ರುವಿರುವಾಗಲೂ ದಾರಿ ತೋರಿಸಿ ಹೋಗುತ್ತದೆ.'],
+  ['ಆರೋಹಣ ಕ್ರಮ','ಮೋಕ್ಷ ದಾರಿ: ①ವಿವೇಕ ②ವೈರಾಗ್ಯ ③ಶ್ರದ್ಧ ④ಭಕ್ತಿ — ಈ ನಾಲ್ಕು ಇಲ್ಲದಿದ್ದರೆ ಮುಂದೆ ಹೋಗಲಾಗದು.']
+ ]},
+{lb:'ಕಿಷ್ಕಿಂಧಾ',sub:'ಯೋಗ\nಅಭ್ಯಾಸ',dot:'#854F0B',bg:'#FAEEDA',tc:'#633806',
+ th:'ಉಸಿರಿನ ಮೂಲಕ ದೇಹ-ಮನಸ್ಸಿನ ಮೇಲೆ ನಿಯಂತ್ರಣ ಸಾಧಿಸುವ ಅಭ್ಯಾಸ.',
+ ev:[
+  ['ರಾಮ-ಸುಗ್ರೀವ ಸ್ನೇಹ','ದೇಹ ಮತ್ತು ಪ್ರಾಣ ಒಂದಾಗಬೇಕು — ಇಲ್ಲದಿದ್ದರೆ ಯೋಗ ಅಸಾಧ್ಯ. ಈ ಸ್ನೇಹ = ಸಮನ್ವಯ.'],
+  ['ವಾಲಿ ವಧೆ','ಕೆಳಮುಖ ಉಸಿರು (ಅಪಾನ ವಾಯು) ದುರ್ಬಲ ಆಗಬೇಕು — ಆಗ ಮೇಲ್ಮುಖ ಶಕ್ತಿ ಏಳಲು ಸಾಧ್ಯ.'],
+  ['ವಾನರ ಹುಡುಕಾಟ','ನಾಡಿ ಶೋಧನ — ದೇಹದ ಎಲ್ಲ ನರ-ನಾಡಿ ಶುದ್ಧ ಮಾಡುವ ಪ್ರಾಣಾಯಾಮ.'],
+  ['ಸ್ವಯಂಪ್ರಭಾ ಗುಹೆ','ಕುಂಭಕ — ಉಸಿರು ನಿಲ್ಲಿಸಿ ಒಳಗಿನ ಬೆಳಕು ಕಾಣುವ ಅಭ್ಯಾಸ.'],
+  ['ಸಂಪಾತಿ ಸಹಾಯ','ಕುಂಭಕದಲ್ಲಿ ಶುದ್ಧ ಸ್ವಭಾವ ಎಲ್ಲಿದೆ ಗೊತ್ತಾಗುತ್ತದೆ — ಆದರೆ ಗುರು ಉಪದೇಶ ಬೇಕು.']
+ ]},
+{lb:'ಸುಂದರ',sub:'ಕುಂಡಲಿನಿ\nಜಾಗೃತಿ',dot:'#0F6E56',bg:'#E1F5EE',tc:'#085041',
+ th:'ಕುಂಡಲಿನಿ ಶಕ್ತಿ ಮೇಲಕ್ಕೆ ಏರುವ ಯಾತ್ರೆ — ಮೋಕ್ಷದ ಕದ ತಟ್ಟುವ ಕ್ಷಣ.',
+ ev:[
+  ['ಮೈನಾಕ ಪರ್ವತ','ಬೆನ್ನೆಲುಬಿನ ಕಾಲುವೆಯಲ್ಲಿ (ಸುಷುಮ್ನಾ) ಶಕ್ತಿ ಚಲಿಸಲು ಶುರು — ಮೊದಲ ಜಾಗೃತಿ.'],
+  ['ಸುರಸಾ ದೇವಿ','ಕುಂಡಲಿನಿ ಮೇಲೆ ಏರಿತು — ಅಜ್ಞಾನದ ಮೊದಲ ಬಾಗಿಲು ತೆರೆಯಿತು.'],
+  ['ಸೀತೆ ಕಂಡ; ಮುದ್ರಿಕೆ ಕೊಟ್ಟ','ಶುದ್ಧ ಸ್ವಭಾವ ಅಜ್ಞಾನದ ಮಧ್ಯದಲ್ಲೂ ಬದುಕಿದೆ — ಬುದ್ಧಿ ಸಂದೇಶ ತಲುಪಿತು.'],
+  ['ಲಂಕಾ ದಹನ','ಮೂಲಾಧಾರ ಚಕ್ರದ ಅಡೆತಡೆ ಸುಟ್ಟು ಹೋಯಿತು — ಒಳಗಿನ ಕ್ರಾಂತಿ.'],
+  ['ಚೂಡಾಮಣಿ ಸ್ವೀಕಾರ','ಶುದ್ಧ ಸ್ವಭಾವ ಸಂದೇಶ ಕಳಿಸಿತು — ಮನಸ್ಸು ಮುಂದಿನ ಹಂತಕ್ಕೆ ಸಿದ್ಧ.']
+ ]},
+{lb:'ಯುದ್ಧ',sub:'ಸಮಾಧಿ\nಯಾತ್ರೆ',dot:'#534AB7',bg:'#EEEDFE',tc:'#3C3489',
+ th:'ಸಮಾಧಿ ಎಂದರೆ ಒಳಗಿನ ಮಹಾ ಯುದ್ಧ — "ನಾನು ಬ್ರಹ್ಮ" ಜ್ಞಾನ ಕೊನೆಗೆ ಗೆಲ್ಲುತ್ತದೆ.',
+ ev:[
+  ['ಸೇತು ಬಂಧನ','"ಓಂ" ಕಾರ — ಸಮಾಧಿ ಸಮುದ್ರ ದಾಟಿಸುವ ಸೇತು. ಧ್ಯಾನದ ಮೊದಲ ಹೆಜ್ಜೆ.'],
+  ['ರಾಮ-ರಾವಣ ಯುದ್ಧ','ಸಮಾಧಿಯಲ್ಲಿ ಬುದ್ಧಿ ಮತ್ತು ಅಜ್ಞಾನ ಮುಖಾಮುಖಿ — ಇದೇ ಒಳಗಿನ ಮಹಾ ಯುದ್ಧ.'],
+  ['ಆದಿತ್ಯ ಹೃದಯ','ಸಮಾಧಿ ಆಳದಲ್ಲಿ ಕಾಣಿಸುವ ಜ್ಯೋತಿ — "ನನ್ನ ಒಳಗಿನ ಬೆಳಕು ಮತ್ತು ಸೂರ್ಯ ಒಂದೇ."'],
+  ['"ಅಹಂ ಬ್ರಹ್ಮಾಸ್ಮಿ"','"ನಾನು ಬ್ರಹ್ಮ" ಎಂದು ತಿಳಿದಾಗ ಅಜ್ಞಾನ ಕರಗುತ್ತದೆ — ಇದು ಅನುಭವ, ಕೇವಲ ಅರ್ಥ ಅಲ್ಲ.'],
+  ['ಸೀತೆ ಅಗ್ನಿ ಪ್ರವೇಶ','ನಿರ್ವಿಕಲ್ಪ ಸಮಾಧಿ — ಮನಸ್ಸು ಆತ್ಮದಲ್ಲಿ ಕರಗಿ ಹೋಯಿತು. "ನಾನೇ ಆ ಪರಮ ಶಕ್ತಿ."'],
+  ['ಪಟ್ಟಾಭಿಷೇಕ','ಜ್ಞಾನ ಸಿಂಹಾಸನ — ಬುದ್ಧಿ ತನ್ನ ನಿಜ ಸ್ಥಾನ ತಲುಪಿತು. ಇದೇ ಮೋಕ್ಷ.']
+ ]},
+{lb:'ಉತ್ತರ',sub:'ಜೀವನ್ಮುಕ್ತ\nಸ್ಥಿತಿ',dot:'#5F5E5A',bg:'#F1EFE8',tc:'#444441',
+ th:'ಮೋಕ್ಷ ಪಡೆದ ಮೇಲೆ ಜೀವನ ಹೇಗಿರುತ್ತದೆ — ಜೀವನ್ಮುಕ್ತ ಸ್ಥಿತಿ.',
+ ev:[
+  ['ರಾಮ ರಾಜ್ಯ; ಲವ-ಕುಶ','ಮೋಕ್ಷ ಪಡೆದ ಮೇಲೂ ಜೀವನ ಮುಂದುವರೆಯುತ್ತದೆ — ಒಳಗೆ ಶಾಂತಿ, ಹೊರಗೆ ಕರ್ಮ.'],
+  ['ಅಶ್ವಮೇಧ ಯಾಗ','ಅವಧೂತ — ಯಾವ ನಿಯಮಕ್ಕೂ ಬಂಧಿಸಿಕೊಳ್ಳದ ಸ್ವತಂತ್ರ ಜ್ಞಾನಿ ಸ್ಥಿತಿ.'],
+  ['ಮಹಾಪ್ರಸ್ಥಾನ','ದೇಹ ಬಿಟ್ಟ ನಂತರ ಸಂಪೂರ್ಣ ಮುಕ್ತಿ — ಮತ್ತೆ ಹುಟ್ಟಿಲ್ಲ, ಸಾವಿಲ್ಲ.'],
+  ['ಗಾಯತ್ರಿ ಮಂತ್ರ ಸಮನ್ವಯ','ಈ ಇಡೀ ರಾಮಾಯಣ ಗಾಯತ್ರಿ ಮಂತ್ರದ ವಿಸ್ತಾರ — ಒಂದೇ ಸತ್ಯ ಎರಡು ರೂಪ.']
+ ]}
+];
+var cur=0;
+function buildArc(){var h='';S.forEach(function(s,i){if(i>0)h+='<span class="arr">›</span>';h+='<div class="an'+(i===cur?' on':'')+'" onclick="pick('+i+')">'+'<div class="ac" style="background:'+s.bg+';color:'+s.tc+';border:2px solid '+s.dot+'">'+s.lb+'</div>'+'<div class="al" style="color:'+s.tc+'">'+s.sub.replace('\n','<br>')+'</div>'+'</div>';});document.getElementById('arc').innerHTML=h;}
+function buildPanel(){var s=S[cur];var ev=s.ev.map(function(e,i){return'<div class="ev" onclick="this.classList.toggle(\'open\')">'+'<div class="et"><span class="en">'+(i+1)+'</span><span class="es">'+e[0]+'</span><svg class="ei" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M6 9l6 6 6-6"/></svg></div>'+'<div class="eb"><p class="em">'+e[1]+'</p></div>'+'</div>';}).join('');document.getElementById('panel').innerHTML='<div class="kh" style="background:'+s.bg+'"><p class="kt" style="color:'+s.tc+'">'+s.lb+'ಕಾಂಡ</p><p class="ks" style="color:'+s.tc+'">'+s.th+'</p></div>'+ev;}
+function pick(i){cur=i;buildArc();buildPanel();}
+buildArc();buildPanel();
+</script>
+</body>
+</html>

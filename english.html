@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ramayana Inner Meaning — English</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&family=Source+Sans+3:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#FDFAF5;--surface:#FFF8EE;--border:#E8DFC8;--border2:#D4C4A0;
+  --text:#2C1810;--text2:#6B4E2A;--text3:#9A7550;
+  --accent:#8B3A0F;
+  --radius:10px;
+}
+body{background:var(--bg);color:var(--text);font-family:'Source Sans 3',sans-serif;min-height:100vh}
+.top-bar{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;border-bottom:0.5px solid var(--border);background:var(--surface)}
+.back-btn{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--text3);text-decoration:none;transition:color .15s}
+.back-btn:hover{color:var(--accent)}
+.back-btn svg{width:16px;height:16px}
+.lang-badge{font-size:11px;padding:3px 10px;border-radius:20px;background:var(--border);color:var(--text2);font-weight:500}
+.hero{padding:32px 24px 20px;max-width:760px;margin:0 auto}
+.hero-title{font-family:'Lora',serif;font-size:22px;font-weight:700;color:var(--accent);line-height:1.4;margin-bottom:6px}
+.hero-sub{font-size:13px;color:var(--text3);line-height:1.6}
+.widget-wrap{max-width:760px;margin:0 auto;padding:0 24px 48px}
+
+.arc{display:flex;align-items:flex-start;gap:0;padding:1rem 0 1.25rem;overflow-x:auto}
+.an{display:flex;flex-direction:column;align-items:center;gap:5px;cursor:pointer;flex-shrink:0;width:88px}
+.ac{width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:9.5px;font-weight:500;text-align:center;line-height:1.2;transition:transform .18s,box-shadow .18s}
+.an.on .ac{transform:scale(1.18);box-shadow:0 0 0 3px var(--border2)}
+.al{font-size:10px;text-align:center;line-height:1.35;color:var(--text3)}
+.arr{color:var(--text3);font-size:18px;flex-shrink:0;margin-top:15px;padding:0 1px}
+
+.panel{border:0.5px solid var(--border2);border-radius:var(--radius);overflow:hidden;background:#fff}
+.kh{padding:14px 16px 12px}
+.kt{font-family:'Lora',serif;font-size:15px;font-weight:700;margin:0 0 4px}
+.ks{font-size:12px;margin:0;line-height:1.55;font-style:italic;opacity:.85}
+.ev{border-top:0.5px solid var(--border);cursor:pointer;transition:background .12s}
+.ev:hover{background:#FDFAF5}
+.et{display:flex;align-items:flex-start;gap:10px;padding:10px 16px}
+.en{font-size:11px;color:var(--text3);min-width:20px;flex-shrink:0;padding-top:2px}
+.es{font-size:13px;font-weight:500;color:var(--text);flex:1;line-height:1.5}
+.ei{flex-shrink:0;padding-top:3px;transition:transform .15s;color:var(--text3)}
+.ev.open .ei{transform:rotate(180deg)}
+.eb{display:none;padding:2px 16px 12px 46px}
+.ev.open .eb{display:block}
+.em{font-size:13px;color:var(--text2);line-height:1.7;margin:4px 0 0}
+</style>
+</head>
+<body>
+
+<div class="top-bar">
+  <a class="back-btn" href="index.html">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+    Back to Home
+  </a>
+  <span class="lang-badge">English</span>
+</div>
+
+<div class="hero">
+  <div class="hero-title">Ramayana — The Inner Meaning</div>
+  <div class="hero-sub">Based on <em>Śrīmadhrāmāyaṇada Antarārtha</em> by Yadatōre Subbarāya Śarma. Select a Kānda, then tap any event to reveal its esoteric meaning in plain language.</div>
+</div>
+
+<div class="widget-wrap">
+  <div class="arc" id="arc"></div>
+  <div class="panel" id="panel"></div>
+</div>
+
+<script>
+var S=[
+{lb:'Bāla',sub:'Creation\nMystery',dot:'#3B6D11',bg:'#EAF3DE',tc:'#27500A',
+ th:'How the mind takes shape when a child is born — the mystery of creation.',
+ ev:[
+  ['Vishnu takes four forms','One soul appears in four ways — intellect (Rāma), mind (Lakshmana), ego (Bharata), memory (Shatrughna). These are the four inner powers within each of us.'],
+  ['Slaying of Tātakā','Tātakā = ignorance. To begin any spiritual journey, ignorance must be defeated first — this is step one.'],
+  ['Liberation of Ahalyā','A mind frozen by body-identification comes back to life with a touch of knowledge.'],
+  ['Breaking Shiva\'s bow; Sītā\'s marriage','Pure nature (Sītā) + intellect (Rāma) must unite — only then is true knowledge possible.'],
+  ['Rāma returns to Ayodhyā','Every atom of the body is filled with that supreme power — creation is complete.']
+ ]},
+{lb:'Ayodhyā',sub:'Entering\nthe Body',dot:'#185FA5',bg:'#E6F1FB',tc:'#0C447C',
+ th:'We have built a home called the body — the story of building it, living in it, and eventually leaving.',
+ ev:[
+  ['Kaikeyī sends Rāma to the forest','When desire (Kaikeyī) goes astray, intellect loses its throne. When our wants turn selfish, wisdom retreats to the corner.'],
+  ['The Ānandamaya Kosha','The first layer of the self: the thin veil between ordinary happiness and the divine.'],
+  ['The Vijñānamaya Kosha — Chitrakūta','The first question: "Who am I?" — the belief "I am this body" is born here.'],
+  ['Bharata rules with Rāma\'s sandals','Ego is necessary — but it must serve intellect, not rule it. The art of acting without the pride of "I did this."'],
+  ['The Manomaya Kosha — Atri\'s āshrama','"You are mine" — the sense of relationship is born. Desire takes its first clear form.']
+ ]},
+{lb:'Aranya',sub:'Sensory\nBondage',dot:'#534AB7',bg:'#EEEDFE',tc:'#3C3489',
+ th:'What happens when we become slaves to our senses — and the path out.',
+ ev:[
+  ['Awakening of the senses','When intellect stirs, the senses awaken one by one — ears, eyes, taste, smell, touch all begin their work.'],
+  ['The golden deer','The golden deer = the attraction of beautiful things. When intellect falls for illusion, energy is lost.'],
+  ['Abduction of Sītā','When both intellect and mind stray, passion (Rāvana) steals the pure nature — it lies imprisoned in the Mūlādhāra chakra.'],
+  ['Jatāyu\'s sacrifice','Sacred knowledge (the guru) shows the way even against an enemy far stronger than itself.'],
+  ['The ladder of ascent','The four prerequisites for liberation: ①Discernment ②Detachment ③Faith ④Devotion — without these four, the path ahead is closed.']
+ ]},
+{lb:'Kishkindhā',sub:'Yoga\nPractice',dot:'#854F0B',bg:'#FAEEDA',tc:'#633806',
+ th:'Gaining mastery over body and mind through the breath.',
+ ev:[
+  ['Rāma–Sugrīva friendship','Body and prāna must become allies — without this union, yoga is impossible. The friendship symbolizes coordination.'],
+  ['Slaying of Vāli','The downward breath (apāna vāyu) must be weakened — only then can the upward energy rise.'],
+  ['The monkey search parties','Nādi shodhana — the prānāyāma that purifies every nerve and channel in the body.'],
+  ['The cave of Svayamprabhā','Kumbhaka — holding the breath to perceive the inner light.'],
+  ['Sampāti\'s guidance','In kumbhaka one glimpses where the pure nature resides — but the guru\'s instruction is still needed to go further.']
+ ]},
+{lb:'Sundara',sub:'Kundalinī\nAwakening',dot:'#0F6E56',bg:'#E1F5EE',tc:'#085041',
+ th:'The beautiful journey of kundalinī energy rising — the moment of knocking on liberation\'s door.',
+ ev:[
+  ['Mount Mainaka','The energy begins to move through the spinal channel (Sushumnā) — the first stirring of awakening.'],
+  ['Surasā Devi','Kundalinī rises — the first door of ignorance opens.'],
+  ['Finding Sītā; giving the ring','Pure nature survives even in the midst of ignorance — the message of the intellect has reached it.'],
+  ['Burning of Lanka','The obstruction at the Mūlādhāra chakra is burned away — an inner revolution.'],
+  ['Receiving the Chūdāmani','Pure nature sends word — the mind is ready for the next stage.']
+ ]},
+{lb:'Yuddha',sub:'Samādhi\nJourney',dot:'#534AB7',bg:'#EEEDFE',tc:'#3C3489',
+ th:'Samādhi is a great inner war — the knowledge "I am Brahman" finally wins.',
+ ev:[
+  ['Building the bridge','The syllable "Om" — the bridge that crosses the ocean of samādhi. The first step of meditation.'],
+  ['The war of Rāma and Rāvana','In samādhi, intellect and ignorance face each other — this is the great inner war.'],
+  ['The Āditya Hridayam','The light that appears in the depths of samādhi — "The light within me and the sun are one."'],
+  ['"Aham Brahmāsmi"','When one knows "I am Brahman," ignorance dissolves — this is direct experience, not mere understanding.'],
+  ['Sītā enters the fire','Nirvikalpa samādhi — the mind dissolves completely into the Self. "I am that supreme power."'],
+  ['The coronation','The throne of knowledge — intellect reaches its true seat. This is liberation.']
+ ]},
+{lb:'Uttara',sub:'Living\nLiberation',dot:'#5F5E5A',bg:'#F1EFE8',tc:'#444441',
+ th:'What life looks like after liberation — the state of the jīvanmukta.',
+ ev:[
+  ['Rāma\'s reign; birth of Lava-Kusha','Even after liberation, life continues — inner peace, outer action. The liberated one still fulfills their duties.'],
+  ['The Ashvamedha yāga','The avadhūta — the state of the free sage, bound by no rule or convention.'],
+  ['The great departure','Complete liberation after leaving the body — no more birth, no more death.'],
+  ['Alignment with Gāyatrī','This entire Rāmāyana is an expansion of the Gāyatrī mantra — one truth, two forms.']
+ ]}
+];
+var cur=0;
+function buildArc(){var h='';S.forEach(function(s,i){if(i>0)h+='<span class="arr">›</span>';h+='<div class="an'+(i===cur?' on':'')+'" onclick="pick('+i+')">'+'<div class="ac" style="background:'+s.bg+';color:'+s.tc+';border:2px solid '+s.dot+'">'+s.lb+'</div>'+'<div class="al">'+s.sub.replace('\n','<br>')+'</div>'+'</div>';});document.getElementById('arc').innerHTML=h;}
+function buildPanel(){var s=S[cur];var ev=s.ev.map(function(e,i){return'<div class="ev" onclick="this.classList.toggle(\'open\')">'+'<div class="et"><span class="en">'+(i+1)+'</span><span class="es">'+e[0]+'</span><svg class="ei" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M6 9l6 6 6-6"/></svg></div>'+'<div class="eb"><p class="em">'+e[1]+'</p></div>'+'</div>';}).join('');document.getElementById('panel').innerHTML='<div class="kh" style="background:'+s.bg+'"><p class="kt" style="color:'+s.tc+'">'+s.lb+' Kānda</p><p class="ks" style="color:'+s.tc+'">'+s.th+'</p></div>'+ev;}
+function pick(i){cur=i;buildArc();buildPanel();}
+buildArc();buildPanel();
+</script>
+</body>
+</html>
